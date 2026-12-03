@@ -12,7 +12,6 @@ Software developer. I build web apps, developer tools and automation, and I work
 ## Live work
 
 - [replytable.com](https://replytable.com): site built from scratch, with structured data and question-and-answer pages written for AI search.
-- [limebot.org](https://limebot.org): Search Console and Bing Webmaster setup, IndexNow, schema and page structure.
 
 ## Public repos
 
